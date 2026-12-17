@@ -1,2 +1,4 @@
-# sandeeprepob1
-sandeep git repo for batch 1
+## Release checklist
+- Review
+- Test
+- Approve
