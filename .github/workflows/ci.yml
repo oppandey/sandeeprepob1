@@ -11,7 +11,6 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/upload-artifact@v4
         with:
           name: website
           path: /
